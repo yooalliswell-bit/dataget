@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "@vercel/postgres": "^0.10.0",
+    "axios": "^1.16.1",
+    "cheerio": "^1.2.0"
+  },
+  "name": "dataget",
+  "version": "1.0.0",
+  "description": "",
+  "main": "Node.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
